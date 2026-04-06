@@ -1,0 +1,34 @@
+{
+  "name": "python-ai-skills",
+  "version": "1.0.0",
+  "description": "Production-ready AI agent skills for Python, Django, FastAPI, and Flask development",
+  "owner": {
+    "name": "j-aldama"
+  },
+  "plugins": [
+    {
+      "name": "python-core",
+      "source": "./plugins/python-core",
+      "description": "Python 3.12+ best practices, testing with pytest, project structure, and modern tooling",
+      "category": "development"
+    },
+    {
+      "name": "django-expert",
+      "source": "./plugins/django-expert",
+      "description": "Django 5.x development with ORM optimization, DRF, security, testing, and deployment best practices",
+      "category": "development"
+    },
+    {
+      "name": "fastapi-expert",
+      "source": "./plugins/fastapi-expert",
+      "description": "FastAPI development with async patterns, Pydantic v2, dependency injection, and production deployment",
+      "category": "development"
+    },
+    {
+      "name": "flask-expert",
+      "source": "./plugins/flask-expert",
+      "description": "Flask development with Blueprints, SQLAlchemy, testing, and production patterns",
+      "category": "development"
+    }
+  ]
+}
